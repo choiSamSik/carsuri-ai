@@ -1,0 +1,67 @@
+// value of flex-flow
+$display-flex-column-no: column nowrap;
+$display-flex-row-no: row nowrap;
+$display-flex-column-wrap: column wrap;
+$display-flex-row-wrap: row wrap;
+$display-flex-column-re-no: column-reverse nowrap;
+$display-flex-row-re-no: row-reverse nowrap;
+$display-flex-column-re-wrap: column-reverse wrap;
+$display-flex-row-re-wrap: row-reverse wrap;
+
+@mixin animate($animation, $duration, $method, $times) {
+  animation: $animation $duration $method $times;
+}
+
+@mixin keyframes($name) {
+  @keyframes #{$name} {
+    @content;
+  }
+}
+
+@mixin transition($x...) {
+  -webkit-transition: $x;
+  -moz-transition: $x;
+  -ms-transition: $x;
+  -o-transition: $x;
+  transition: $x;
+}
+
+@mixin flex($display, $flex-flow, $align-items, $justify-content) {
+  display: $display;
+  flex-flow: $flex-flow;
+  align-items: $align-items;
+  justify-content: $justify-content;
+}
+
+@mixin grid($grid-columns, $grid-rows, $gap, $align, $justify) {
+  display: grid;
+  grid-template-columns: $grid-columns;
+  grid-template-rows: $grid-rows;
+  gap: $gap;
+  align-content: $align;
+  justify-content: $justify;
+}
+
+@mixin grid-item($align-self, $justify-self) {
+  place-self: $align-self $justify-self;
+}
+
+@mixin text-style($color, $size, $weight, $line-height, $align) {
+  color: $color;
+  font-size: $size;
+  font-weight: $weight;
+  line-height: $line-height;
+  text-align: $align;
+}
+
+@mixin image-style($width, $height, $background, $background-size) {
+  width: $width;
+  height: $height;
+  background: $background;
+  background-size: $background-size;
+}
+
+@mixin background-image($background, $background-size) {
+  background: $background;
+  background-size: $background-size;
+}

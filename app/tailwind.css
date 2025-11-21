@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind utilities;
+@tailwind components;
+
+
+
+/* MUI와 Tailwind 조화를 위한 추가 스타일 */
+@layer base {
+  /* MUI CssBaseline이 처리하므로 base는 최소화 */
+}
+
+@layer components {
+  .mui-card-hover {
+    @apply hover:shadow-lg transition-shadow duration-300;
+  }
+}
+
+
+@layer utilities {
+  @keyframes shimmer {
+    from {
+      transform: translateX(-100%);
+    }
+    to {
+      transform: translateX(100%);
+    }
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      /* transform: translateY(20px); */
+    }
+    to {
+      opacity: 1;
+      /* transform: translateY(0); */
+    }
+  }
+  
+
+  .skeleton {
+    position: relative;
+    overflow: hidden;
+    background-color: #f1f4f7;  /* base gray color */
+  }
+
+  .skeleton::after {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    transform: translateX(-100%);
+    background-image: linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0) 0,
+      rgba(255, 255, 255, 0.2) 20%,
+      rgba(255, 255, 255, 0.5) 60%,
+      rgba(255, 255, 255, 0)
+    );
+    animation: shimmer 2s infinite;
+    content: '';
+  }
+
+  .content-load{
+    animation: fadeIn 0.3s ease-out forwards;
+  }
+}
+
+/* 여기에 인접선택자 추가 */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px; /* 스크롤바 너비를 최소화 */
+  height: 4px; /* 가로 스크롤바 높이 최소화 */
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #ccc; /* 기본적인 중간 톤의 회색 설정 */
+  border-radius: 0; /* 완전히 평평하게 설정 */
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background-color: transparent; /* 트랙을 투명하게 해서 시각적인 방해를 줄임 */
+  border-radius: 0; /* 트랙도 평평하게 설정 */
+}
+
+/* Firefox 브라우저를 위한 스크롤바 설정 */
+.custom-scrollbar {
+  scrollbar-width: thin; /* 스크롤바를 얇게 설정 */
+  scrollbar-color: #ccc transparent; /* 스크롤바 thumb 색상과 트랙 색상 */
+}
+
+.custom-scrollbar::-webkit-scrollbar-button {
+  display: none; /* 스크롤바 버튼을 숨김 */
+}
+
+
+body::-webkit-scrollbar {
+  display: block !important;
+}
+
+#map div[style*="position: absolute"][style*="z-index: 1"][style*="left: 0px"][style*="top: 0px"] {
+  opacity: 0.5;
+}
+
+#map div[style*="position: absolute"][style*="z-index: 0"][style*="left: 0px"][style*="top: 0px"]{
+  opacity:0
+}

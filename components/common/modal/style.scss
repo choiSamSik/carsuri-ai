@@ -1,0 +1,14 @@
+@import '../../../public/scss/foundation.scss';
+
+.fail-text {
+  color: var(--error);
+  font-size: 0.875rem;
+}
+
+body.mobile {
+  .modal-cert {
+    display: none;
+    width: 100%;
+    height: 100%;
+  }
+}

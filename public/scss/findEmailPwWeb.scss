@@ -1,0 +1,63 @@
+@import './foundation.scss';
+
+.backdrop {
+  > .confirm.popup-wrap.web-modal {
+    position: relative;
+    min-width: 400px;
+    padding: 37px 40px 40px;
+    background: #fff;
+    border-radius: 5px;
+    > .mobile-certification {
+      @include flex(flex, $display-flex-column-no, center, center);
+      gap: 17px;
+      > .popup-header {
+        width: 100%;
+        padding: 0;
+        @include flex(flex, $display-flex-row-no, center, center);
+        > h3 {
+          @include text-style(var(#222), 22px, 700, 1, center);
+          letter-spacing: -0.3px;
+        }
+        > img {
+          position: absolute;
+          top: 37px;
+          right: 40px;
+          content: url('/images/ui_btn_x.png') no-repeat 0 0;
+          width: 15px;
+          height: 15px;
+          cursor: pointer;
+        }
+      }
+      > hr {
+        display: none;
+      }
+      > .popup-contents {
+        padding: 0;
+        > p {
+          @include text-style(var(#7790ad), 14px, 500, 20px, center);
+          letter-spacing: -0.3px;
+          word-break: keep-all;
+          margin-bottom: 40px;
+        }
+        > div.ui-placeholder {
+          > span[role='button'] {
+            border-radius: 2px;
+            background: #4f5f72;
+            cursor: pointer;
+          }
+          &.disabled {
+            > span[role='button'] {
+              opacity: 0.5;
+            }
+          }
+          &:last-of-type {
+            margin-top: 5px !important;
+          }
+        }
+        > span.time-left {
+          letter-spacing: -0.3px;
+        }
+      }
+    }
+  }
+}

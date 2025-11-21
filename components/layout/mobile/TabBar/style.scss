@@ -1,0 +1,94 @@
+$tabBarHeight : 60px;
+
+.tab-bar {
+  display: none;
+}
+
+// @media (max-width: 1280px) {
+  body.mobile{
+    .tab-bar {
+      width: 100%;
+      height: $tabBarHeight;
+      
+      display: block;
+      
+
+      > .gnb {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        position: fixed;
+        z-index: 40;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+        height: $tabBarHeight;
+        flex-shrink: 0;
+        background-color: #fff;
+        padding: 0 5px;
+        line-height: 1;
+        box-shadow: 1px 8px 14px 2px rgba(0, 0, 0, 0.3);
+        > li {
+          flex: 1;
+
+          > a,
+          > div {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            cursor: pointer;
+
+            > .icon {
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              height: 27px;
+              width: 22px;
+              background: url('/images/imgs.png');
+              background-size: 500px;
+              overflow: hidden;
+
+              &.home {
+                background-position: -4px -82px;
+              }
+
+              &.realprice {
+                background-position: -79px -81px;
+              }
+
+              &.property {
+                background-position: -154px -81px;
+              }
+
+              &.deal {
+                background-position: -229px -81px;
+              }
+
+              &.all {
+                background-position: -304px -82px;
+              }
+
+              &.active {
+                background-position-y: -7px;
+
+                &.property {
+                  background-position-y: -6px;
+                }
+              }
+            }
+
+            .gnb-name {
+              font-size: 11px;
+              color: #70767f;
+              font-weight:500;
+              &.active {
+                color: #222;
+                font-weight: bold;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+// }

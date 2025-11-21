@@ -1,0 +1,66 @@
+.pagination {
+  gap: 8px;
+  display: flex;
+  justify-content: center;
+  background: #fff;
+  > .prev,
+  > .caret {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    margin-left: 8px;
+    &::after {
+      content: '';
+      display: block;
+      width: 7px;
+      height: 7px;
+      margin-right: 3px;
+      transform: rotate(135deg);
+      border-right: 2px solid var(--gray-60);
+      border-bottom: 2px solid var(--gray-60);
+    }
+    &.light {
+      &::after {
+        border-right: 2px solid #fff;
+        border-bottom: 2px solid #fff;
+      }
+    }
+    &.disabled {
+      &::after {
+        border-right: 2px solid #c6c6c6;
+        border-bottom: 2px solid #c6c6c6;
+      }
+    }
+    &.caret {
+      &::after {
+        transform: rotate(-45deg);
+      }
+    }
+  }
+  .number {
+    width: 28px;
+    height: 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 18px;
+    letter-spacing: -0.5px;
+    color: var(--gray-60);
+    cursor: pointer;
+    &.active {
+      background: var(--border-color-primary);
+      color: #fff;
+    }
+    &.disabled {
+      color: #c6c6c6;
+    }
+  }
+}
+.divider {
+  height: 8px;
+  background-color: var(--cool-gray-10);
+}

@@ -1,0 +1,56 @@
+:root {
+  /* ---------------------------------- color token ---------------------------------- */
+
+  /* background color */
+  --background-color-default: var(--opacity-white-100);
+  --background-color-gray-light: var(--gray-10);
+  --background-color-cgray-light: var(--cool-gray-10);
+
+  /* border color */
+  --border-color-light: var(--opacity-black-5);
+  --border-color-default: var(--opacity-black-10);
+  --border-color-dark: var(--opacity-black-20);
+  --border-color-cg: var(--cool-gray-20);
+  --border-color-primary: var(--primary);
+  --border-color-primary-dark: var(--primary-dark-20);
+  --border-color-error: var(--error);
+
+  /* text color */
+  --text-color-default: var(--gray-100);
+  --text-color-light: var(--gray-80);
+  --text-color-lighter: var(--gray-60);
+  --text-color-soft: var(--gray-50);
+  --text-color-white: var(--opacity-white-100);
+  --text-color-white-light: var(--opacity-white-80);
+  --text-color-white-lighter: var(--opacity-white-60);
+  --text-color-disabled: var(--gray-70);
+  --text-color-placeholder: var(--gray-50);
+  --text-color-link: var(--blue-70);
+  --text-color-link-hover: var(--blue-80);
+  --text-color-primary: var(--primary);
+  --text-color-primary-hover: var(--primary-dark-10);
+  --text-color-error: var(--error);
+  --text-color-success: var(--success);
+  --text-color-secondary-dark: var(--secondary-dark);
+  --text-color-tertiary-dark: var(--tertiary-dark);
+  --text-color-accent-dark: var(--accent-dark);
+  --text-color-cg-dark: var(--cool-gray-90);
+  --text-color-cg-default: var(--cool-gray-70);
+  --text-color-cg-light: var(--cool-gray-50);
+
+  /* button color */
+  --btn-color-primary: var(--primary);
+  --btn-color-primary-hover: var(--primary-dark-20);
+  --btn-color-white: var(--opacity-white-100);
+  --btn-color-white-hover: var(--gray-10);
+  --btn-color-sub: var(--cool-gray-10);
+  --btn-color-sub-hover: var(--cool-gray-20);
+  --btn-color-disabled: var(--gray-20);
+  --btn-color-disabled: var(--gray-20);
+  --btn-color-disabled-hover: var(--gray-30);
+  --btn-color-gray: var(--gray-30);
+
+  --text-color-tab-default: #70767f;
+  --icon-color-gray: var(--gray-60);
+  --undefined-black: #222222;
+}
